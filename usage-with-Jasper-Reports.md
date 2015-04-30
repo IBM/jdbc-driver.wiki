@@ -17,6 +17,8 @@ JasperStudio 5.6.1+
 4. Rick Click > "Create Data Adapter"
 5. choose "Database JDBC Connection"
 
+[[images/JASPER/setup1.png]]
+[[images/JASPER/setup2.png]]
 
 6. "Test" to check connectivity to the Ariel instance
 
@@ -26,19 +28,23 @@ JasperStudio 5.6.1+
 
 2. choose Blank layout
 
-
+[[images/JASPER/report1.png]]
 
 + Name report
 
+[[images/JASPER/report2.png]]
 
 + choose Data Adapter Source and Build Query
 
+[[images/JASPER/report3.png]]
 
 + Choose display fields
 
+[[images/JASPER/report4.png]]
 
 + Choose grouping fields, and complete wizard
 
+[[images/JASPER/report5.png]]
 
 + Report layout
 + In the Design, Outline view, remove all sections apart from: Title, Column Header, Detail
@@ -46,11 +52,12 @@ JasperStudio 5.6.1+
 + Put 2 adjacent Static Text elements into the Column Headers Section
 + Put 2 adjacent Text Fields elements into the Details Section, under each heading, and use the Expression Editor to target the appropriate query field setup in 13.
 
+[[images/JASPER/report6.png]]
 
 
 15. Preview report to see running data !
 
-
+[[images/JASPER/report-results.png]]
 
 16. Done.
 
