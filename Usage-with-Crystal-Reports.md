@@ -13,9 +13,13 @@ Crystal Reports 20011 Client, with valid license
 #### Create Data Adapter
 
 1. Launch Crystal reports 
+
 2. File > New > Blank report
+
 3. Database > Database Export
+
 4. Database Export Dialog > Create New Connections > JDBC (JNDI)
+
 5. JDC JNDI Dialog >
 
     ```
@@ -44,9 +48,9 @@ Crystal Reports 20011 Client, with valid license
 
 10. Choose Add Command
 
-11. Add Command Dialog:
+11. Add Command Dialog: insert aql statement
     ```
-    insert aql statement, e.g. select * from events
+    select * from events
     ```
 
 12 > OK >
